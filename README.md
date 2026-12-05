@@ -1,4 +1,7 @@
 # Market - WPF Client Application
+
+[Русский README](README.ru.md)
+
 > 🌐 Language Notice: The application interface (WPF client) is in Russian (RU).
 ## 📌 Project Overview
 
